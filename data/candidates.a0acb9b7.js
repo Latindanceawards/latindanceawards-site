@@ -105,7 +105,7 @@ window.__CAND={
     ],
     "oldenburg": [
       {name:"Bailando Oldenburg", sc:[7.0, 10.0, 5.0, 22.9, 8.6, 8.6], fx:["5,0 ★ · 112", "1.756 · 420"], url:"https://www.bailando-oldenburg.de/", st:[]},
-      {name:"Bachataraum", sc:[0.0, 7.0, 8.0, 23.2, 9.0, 7.7], fx:["5,0 ★ · 141", "1.798 · 95"], url:"https://www.bachataraum.de/", st:["Sensual"]},
+      {name:"Bachataraum", sc:[0.0, 8.0, 10.0, 23.2, 9.0, 7.7], fx:["5,0 ★ · 141", "1.798 · 95"], url:"https://www.bachataraum.de/", st:["Sensual"]},
       {name:"Salsa y Sabor", sc:[0.0, 8.0, 7.0, 20.8, 6.9, 0.0], fx:["5,0 ★ · 44", "–"], url:"https://www.salsaysabor.de/", st:["Sensual"]}
     ],
     "fulda": [
