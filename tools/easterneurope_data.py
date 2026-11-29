@@ -261,4 +261,7 @@ SCHOOLS = [
 ]
 # Scoring data not collected yet (years active, beginner offer, events, Instagram, styles).
 # Anything not confirmed counts at the lowest value; schools can confirm it through the application.
-EXTRA = {}
+EXTRA = {
+ 'Sunny Dance Studio': (10, 8, 7, 0, 0, []),  # reply 28 Nov: founded 2011, salsa/bachata/kizomba on different levels, parties + two weekend trips a year
+ 'DANCETIME.RO': (10, 10, 4, 0, 0, []),  # reply 28 Nov: founded 2005, beginner levels 1 and 2, events and parties (Facebook)
+}

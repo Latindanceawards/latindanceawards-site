@@ -130,7 +130,7 @@ def pts(r, v):
 EXTRA = {
  'Szkoła Tańców Karaibskich SHO': (0, 5, 4, 6196, 2951, []),
  'BachataDance.pl': (5, 8, 4, 0, 0, ['Sensual', 'Dominicana', 'Moderna']),
- 'KrakowBachata.pl': (0, 10, 0, 1799, 76, []),
+ 'KrakowBachata.pl': (0, 5, 4, 1799, 76, []),  # reply 28 Nov: teaching since 2023; sporadic practices/parties/weekend workshops; beginner course only from mid-January, current groups intermediate
  'Forum Tańca': (0, 0, 0, 9242, 750, []),
  'Salsa House Kraków': (0, 8, 0, 2738, 867, []),
  'La Rosa Negra': (0, 0, 4, 6179, 1528, []),

@@ -88,4 +88,6 @@ SCHOOLS = [
 ]
 # Scoring data not collected yet for Switzerland (years active, beginner offer, events, Instagram, styles).
 # Anything not confirmed counts at the lowest value; schools can confirm it through the application.
-EXTRA = {}
+EXTRA = {
+ 'Salsa People': (0, 8, 0, 0, 0, []),  # reply 25 Nov (assistant): beginner courses Mon/Wed/Thu confirmed; founding year and events not confirmed
+}

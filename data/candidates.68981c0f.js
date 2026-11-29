@@ -549,7 +549,7 @@ window.__CAND={
     "krakow": [
       {name:"LOFToDANCE", sc:[0, 0, 0, 21.1, 10.0, 0.0], fx:["4,8 ★ · 396", "–"], url:"https://loftodance.pl", st:["Sensual"], np:1, pg:"/pl/szkoly/loftodance"},
       {name:"BachataDance.pl", sc:[5, 8, 4, 20.6, 6.8, 0.0], fx:["5,0 ★ · 42", "–"], url:"https://bachatadance.pl", st:["Sensual", "Dominicana", "Moderna"], np:1, pg:"/pl/szkoly/bachatadance-pl"},
-      {name:"KrakowBachata.pl", sc:[0, 10, 0, 20.7, 6.8, 7.6], fx:["5,0 ★ · 43", "1.799 · 76"], url:"https://krakowbachata.pl", st:[], np:1, pg:"/pl/szkoly/krakowbachata-pl"},
+      {name:"KrakowBachata.pl", sc:[0, 5, 4, 20.7, 6.8, 7.6], fx:["5,0 ★ · 43", "1.799 · 76"], url:"https://krakowbachata.pl", st:[], np:1, pg:"/pl/szkoly/krakowbachata-pl"},
       {name:"Forum Tańca", sc:[0, 0, 0, 19.0, 9.3, 10.0], fx:["4,7 ★ · 169", "9.242 · 750"], url:"https://forumtanca.pl", st:[], np:1, pg:"/pl/szkoly/forum-tanca"},
       {name:"Krambo Dance", sc:[0, 0, 0, 20.7, 7.7, 0.0], fx:["4,9 ★ · 71", "–"], url:"https://www.krambo.pl", st:[], np:1, pg:"/pl/szkoly/krambo-dance"},
       {name:"Salsa House Kraków", sc:[0, 8, 0, 20.0, 8.5, 9.3], fx:["4,8 ★ · 107", "2.738 · 867"], url:"https://salsahousekrakow.pl", st:[], np:1, pg:"/pl/szkoly/salsa-house-krakow"},
@@ -2445,7 +2445,7 @@ window.__CAND={
       {name:"Tanzschule Schwebach", sc:[0, 0, 0, 18.0, 7.5, 0.0], fx:["4,7 ★ · 63", "–"], url:"https://schwebach.at/", st:[], np:1, pg:"/at/schools/tanzschule-schwebach"}
     ],
     "zurich": [
-      {name:"Salsa People", sc:[0, 0, 0, 19.5, 10.0, 0.0], fx:["4,7 ★ · 499", "–"], url:"https://salsapeople.ch/", st:[], np:1, pg:"/ch/schools/salsa-people"},
+      {name:"Salsa People", sc:[0, 8, 0, 19.5, 10.0, 0.0], fx:["4,7 ★ · 499", "–"], url:"https://salsapeople.ch/", st:[], np:1, pg:"/ch/schools/salsa-people"},
       {name:"SalsaRica", sc:[0, 0, 0, 19.1, 9.7, 0.0], fx:["4,7 ★ · 207", "–"], url:"https://www.salsarica.ch/", st:[], np:1, pg:"/ch/schools/salsarica"},
       {name:"BachaSuave", sc:[0, 0, 0, 21.4, 7.3, 0.0], fx:["5,0 ★ · 56", "–"], url:"https://www.bachasuave.com/", st:[], np:1, pg:"/ch/schools/bachasuave"},
       {name:"Fuego y Pasion", sc:[0, 0, 0, 20.2, 7.3, 0.0], fx:["4,9 ★ · 55", "–"], url:"https://www.salsafuegoypasion.ch/", st:[], np:1, pg:"/ch/schools/fuego-y-pasion"},
@@ -2555,7 +2555,7 @@ window.__CAND={
     ],
     "bucharest": [
       {name:"Salsa Factory", sc:[0, 0, 0, 21.3, 7.2, 0.0], fx:["5,0 ★ · 53", "–"], url:"https://salsafactory.ro/", st:[], np:1, pg:"/ee/schools/salsa-factory"},
-      {name:"DANCETIME.RO", sc:[0, 0, 0, 23.7, 9.6, 0.0], fx:["5,0 ★ · 202", "–"], url:"https://dancetime.ro/", st:[], np:1, pg:"/ee/schools/dancetime-ro"},
+      {name:"DANCETIME.RO", sc:[10, 10, 4, 23.7, 9.6, 0.0], fx:["5,0 ★ · 202", "–"], url:"https://dancetime.ro/", st:[], np:1, pg:"/ee/schools/dancetime-ro"},
       {name:"Con Sabor Dance School", sc:[0, 0, 0, 18.5, 8.2, 0.0], fx:["4,7 ★ · 94", "–"], url:"https://con-sabor.ro/", st:[], np:1, pg:"/ee/schools/con-sabor-dance-school"},
       {name:"Global Latino Bucharest", sc:[0, 0, 0, 22.6, 8.3, 0.0], fx:["5,0 ★ · 97", "–"], url:"https://globallatino.ro/", st:[], np:1, pg:"/ee/schools/global-latino-bucharest"},
       {name:"Ginga Bucharest", sc:[0, 0, 0, 14.0, 6.1, 0.0], fx:["4,4 ★ · 28", "–"], url:"https://ginga.ro/", st:[], np:1, pg:"/ee/schools/ginga-bucharest"}
@@ -2661,7 +2661,7 @@ window.__CAND={
     ],
     "varna": [
       {name:"Havana Social Club Varna", sc:[0, 0, 0, 20.7, 6.8, 0.0], fx:["5,0 ★ · 43", "–"], url:"https://havanasocialclub.bg/", st:[], np:1, pg:"/ee/schools/havana-social-club-varna"},
-      {name:"Sunny Dance Studio", sc:[0, 0, 0, 21.1, 8.1, 0.0], fx:["4,9 ★ · 89", "–"], url:"https://sunnysalsa.com/", st:[], np:1, pg:"/ee/schools/sunny-dance-studio"},
+      {name:"Sunny Dance Studio", sc:[10, 8, 7, 21.1, 8.1, 0.0], fx:["4,9 ★ · 89", "–"], url:"https://sunnysalsa.com/", st:[], np:1, pg:"/ee/schools/sunny-dance-studio"},
       {name:"Dance Studio Lets Dance", sc:[0, 0, 0, 17.0, 5.0, 0.0], fx:["4,9 ★ · 15", "–"], url:"https://letsdance.bg/", st:[], np:1, pg:"/ee/schools/dance-studio-lets-dance"},
       {name:"Salsa Club Malambo Varna", sc:[0, 0, 0, 18.6, 6.9, 0.0], fx:["4,8 ★ · 44", "–"], url:"https://salsa-clubmalambo.com/", st:[], np:1, pg:"/ee/schools/salsa-club-malambo-varna"},
       {name:"Brand Dance Varna", sc:[0, 0, 0, 17.1, 4.6, 0.0], fx:["5,0 ★ · 12", "–"], url:"https://branddancestudio.com/", st:[], np:1, pg:"/ee/schools/brand-dance-varna"}
