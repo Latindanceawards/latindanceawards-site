@@ -42,7 +42,7 @@ window.__CAND={
     ],
     "saarbruecken": [
       {name:"Cubaila", sc:[8.0, 7.0, 10.0, 22.9, 8.6, 9.3], fx:["5,0 ★ · 116", "3.623 · 551"], url:"https://www.cubaila.de/", st:[]},
-      {name:"Bachatasaar", sc:[0.0, 10.0, 9.0, 22.9, 8.6, 8.3], fx:["5,0 ★ · 116", "1.512 · 284"], url:"https://bachatasaar.de/", st:["Sensual"]},
+      {name:"Bachatasaar", sc:[0.0, 10.0, 10.0, 22.9, 8.6, 8.3], fx:["5,0 ★ · 116", "1.512 · 284"], url:"https://bachatasaar.de/", st:["Sensual"]},
       {name:"Belinda Brandl Tanzschule", sc:[10.0, 8.0, 5.0, 17.3, 5.8, 6.9], fx:["4,8 ★ · 23", "425 · 123"], url:"https://www.salsa-dancing.de/", st:[]},
       {name:"Salsa con Corazón Saarbrücken", sc:[0.0, 7.0, 3.0, 17.9, 5.1, 0.0], fx:["5,0 ★ · 16", "–"], url:"https://salsa-con-corazon-sb.com/", st:[]}
     ],
@@ -88,7 +88,7 @@ window.__CAND={
       {name:"Lazarte Dance Academy", sc:[0.0, 10.0, 6.0, 21.5, 7.3, 6.0], fx:["5,0 ★ · 58", "404 · 31"], url:"https://www.lazartedanceacademy.de/", st:[]},
       {name:"Mike Dance", sc:[0.0, 6.0, 9.0, 20.2, 6.7, 7.9], fx:["4,9 ★ · 40", "763 · 211"], url:"https://mike-dance.de/", st:[]},
       {name:"Salsa Tanzen Munich", sc:[0.0, 10.0, 5.0, 18.5, 6.0, 6.9], fx:["4,9 ★ · 27", "761 · 61"], url:"https://salsatanzenmunich.com/", st:["Sensual"]},
-      {name:"Casa Ritmo Dance Academy", sc:[0.0, 8.0, 8.0, 17.5, 4.9, 5.8], fx:["5,0 ★ · 14", "436 · 20"], url:"https://casaritmo.de/", st:["Sensual"]},
+      {name:"Casa Ritmo Dance Academy", sc:[0.0, 8.0, 4.0, 17.5, 4.9, 5.8], fx:["5,0 ★ · 14", "436 · 20"], url:"https://casaritmo.de/", st:["Sensual"]},
       {name:"Dance Munich", sc:[0.0, 8.0, 3.0, 0.0, 0.0, 0.0], fx:["–", "–"], url:"https://dancemunich.de/", st:[]}
     ],
     "koeln": [
