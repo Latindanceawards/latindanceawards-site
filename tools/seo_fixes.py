@@ -39,7 +39,7 @@ h = h.replace('content="Bachata-Ranking für Europa: alle 1803 Schulen in einer 
 g = [
  {"@context": "https://schema.org", "@type": "Organization", "@id": "https://latindanceawards.com/#org",
   "name": "Latin Dance Awards", "url": "https://latindanceawards.com/",
-  "logo": "https://latindanceawards.com/badge-bachata-europe.svg",
+  "logo": "https://latindanceawards.com/badge-bachata-europe.png",
   "founder": {"@type": "Person", "name": "Mateus Alves"},
   "address": {"@type": "PostalAddress", "addressLocality": "München", "addressCountry": "DE"}},
  {"@context": "https://schema.org", "@type": "WebSite", "@id": "https://latindanceawards.com/#site",

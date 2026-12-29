@@ -109,7 +109,7 @@ def hero(edition, h1, lede, facts, ctas):
     <div class="facts rise d4">{''.join(f'<span>{ICON[ic]}{t("span", d, e)}</span>' for ic, d, e in facts)}</div>
     <div class="ctas rise d5">{ctas}</div>
   </div>
-  <div class="seal-box rise d3"><img class="seal" src="badge-bachata-europe.svg" alt="Siegel der Bachata Awards Europa" width="360" height="360" fetchpriority="low"></div>
+  <div class="seal-box rise d3"><img class="seal" src="badge-bachata-europe.png" alt="Siegel der Bachata Awards Europa" width="360" height="360" fetchpriority="low"></div>
 </div></section>'''
 
 def sec(h2, body, alt=True, sid=''):
